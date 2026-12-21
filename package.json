@@ -1,0 +1,25 @@
+{
+  "name": "huawei-wallet-react",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shlcharolia/huawei-wallet-react.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/shlcharolia/huawei-wallet-react/issues"
+  },
+  "homepage": "https://github.com/shlcharolia/huawei-wallet-react#readme",
+  "dependencies": {
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.5"
+  }
+}
